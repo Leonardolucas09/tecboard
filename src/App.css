@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  padding: 32px;
+  background-color: var(--background, #06151a);
+}
+
+.container {
+  width: 1000px;
+  max-width: 90%;
+  margin: 0 auto;
+}
+
+.eventos {
+  display: flex;
+  gap: 24px;
+  flex-wrap: nowrap;
+}
